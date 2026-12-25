@@ -4,5 +4,6 @@ Root of [warithh.github.io](https://warithh.github.io/). It opens the [portfolio
 
 | Old address | New address |
 | --- | --- |
-| `/engeaxam/` | [`/english-proficiency-forms/`](https://warithh.github.io/english-proficiency-forms/) |
+| `/engeaxam/` | [`/watani-exam/`](https://warithh.github.io/watani-exam/) |
+| `/english-proficiency-forms/` | [`/watani-exam/`](https://warithh.github.io/watani-exam/) |
 | `/WARITHARABICEXAM/` | [`/national-arabic-exam/`](https://warithh.github.io/national-arabic-exam/) |
